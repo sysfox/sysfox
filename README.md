@@ -26,7 +26,7 @@ GitHub Stats:
   ├─ Stars Earned: 15
   ├─ Commits (This Year): 1886
   ├─ Total PRs: 174
-  ├─ Total Issues: 91
+  ├─ Total Issues: 92
   └─ Contributed to (Last Year): 32
 
 ```
